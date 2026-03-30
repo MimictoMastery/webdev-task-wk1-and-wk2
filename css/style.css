@@ -1,0 +1,32 @@
+h1 {
+    color:purple;
+    font-weight: bold;
+    text-align: center;
+}
+li {
+    margin-bottom: 15px;
+    transition: 0.5s;
+}
+
+li:hover {
+    background-color: rgb(176, 237, 234);
+    font-size: 19px;
+}
+
+    strong { color:green;       
+}
+
+p {
+    color:blue; font-size: 18px;
+
+}
+
+body {
+    font-family: Arial;
+    padding: 20px;
+    background-color: rgb(227, 233, 233);
+}   
+
+
+
+
